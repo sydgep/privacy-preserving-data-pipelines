@@ -54,7 +54,7 @@ Install the required Python libraries:
 
 ```bash
 python -m pip install --upgrade pip
-python -m pip install "prefect==3.6.20" docker pandas pyarrow
+python -m pip install "prefect==3.6.20""fastapi<0.115.0" docker pandas pyarrow
 ```
 
 Prefect manages workflow orchestration, while the Docker Python SDK enables container execution. Pandas and PyArrow support reading and displaying Parquet outputs.
